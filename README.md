@@ -340,7 +340,7 @@ Alert: YES
 * Smart City Solutions
 
 ---
-
+Link - https://smart-waste-management-bin-gqeorr5acgz8i9ay3kptd3.streamlit.app/
 ## 👨‍💻 Author
 
 Yashika Aggarwal
